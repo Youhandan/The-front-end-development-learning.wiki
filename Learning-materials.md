@@ -27,7 +27,15 @@
 [Wiki极客学院](http://wiki.jikexueyuan.com/)<br>
 [W3School英文版](http://www.w3schools.com/)<br>
 [W3School中文版](http://www.w3school.com.cn/)<br>
-[慕课网](http://www.imooc.com/):&nbsp;&nbsp;基础教程网
+[慕课网](http://www.imooc.com/)
+#其他实用网站
+[在线PS](http://www.uupoop.com/)<br>
+[百度前端技术学院](http://ife.baidu.com/)<br>
+**春季班时间表**
+* 报名窗口开放时间：3月4日 至 3月20日
+* 任务实践学习开放时间：3月14日 至 5月3日
+* 竞赛任务挑战时间：5月3日 至 5月31日
+
 
 
 
