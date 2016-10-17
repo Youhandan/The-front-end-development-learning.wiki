@@ -3,6 +3,9 @@
 [HTML和CSS高级指南之二——定位详解](http://www.w3cplus.com/css/advanced-html-css-lesson2-detailed-css-positioning.html)<br>
 [Centering in CSS: A Complete Guide](https://css-tricks.com/centering-css-complete-guide/):&nbsp;&nbsp;完整讨论了不同情况下的居中方案<br>
 [Get HTML & CSS Tips In Your Inbox](http://howtocenterincss.com/):&nbsp;&nbsp;居中代码生成器<br>
+[Flex 布局教程：语法篇](http://www.ruanyifeng.com/blog/2015/07/flex-grammar.html)  
+[Flex 布局教程：实例篇](http://www.ruanyifeng.com/blog/2015/07/flex-examples.html):&nbsp;&nbsp;骰子的布局,网格布局,圣杯布局,输入框的布局,悬挂式布局,固定的底栏,流式布局  
+[深入理解css3中的flex-grow、flex-shrink、flex-basis](http://zhoon.github.io/css3/2014/08/23/flex.html)
 #Frameworks & Engine
 [Spring官网](https://spring.io/)<br>
 [Web MVC framework](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html):&nbsp;&nbsp;Web MVC介绍<br>
