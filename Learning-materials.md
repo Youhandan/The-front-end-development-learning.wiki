@@ -52,6 +52,7 @@
 [W3School英文版](http://www.w3schools.com/)   
 [W3School中文版](http://www.w3school.com.cn/)   
 [慕课网](http://www.imooc.com/)   
+[前端网](http://www.qdfuns.com/):&nbsp;&nbsp;前端社区   
 #其他实用网站   
 [在线PS](http://www.uupoop.com/)   
 [百度前端技术学院](http://ife.baidu.com/)   
