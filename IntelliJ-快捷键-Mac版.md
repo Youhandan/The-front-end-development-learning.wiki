@@ -141,6 +141,7 @@ F6 移动文件到指定目录
 #九、Live Templates（动态代码模板）  
 ⌘⌥J 弹出模板选择窗口，将选定的代码使用动态模板包住  
 ⌘J 插入自定义动态代码模板  
+preference->Edite->Live Template->设置函数缩写
 #十、General（通用）
 ⌘1...⌘9 打开相应编号的工具窗口  
 ⌘S 保存所有  
