@@ -229,5 +229,3 @@ F12 返回到前一个工具窗口
 F3选中文件/文件夹/代码行，添加/取消书签  
 
 
-设置函数    
-Preference -> Editor -> Live Templates
